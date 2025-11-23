@@ -1,0 +1,241 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+.main-container{
+    display: flex;
+    background-color: rgb(40, 167, 185);
+    justify-content:center ;
+    align-items: center;
+    height: 80px;
+
+    
+}
+form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 120px;
+    margin-left: 120px;
+}
+ul{ 
+    font-weight: bold;
+    display: flex;
+    font-size: 20px;
+    padding-right: 100px;
+    justify-content: center;
+    align-items: center;}
+    input[type="text"]{
+        height: 50px;
+        width: 350px;
+        border-radius: 5px;
+        border: none;
+        padding-left: 10px;
+    }
+    
+    .search-button{
+        height: 50px;
+        width: 100px;
+        border-radius: 5px;
+        border: none;
+        margin-left: 10px;
+        background-color: rgb(19, 183, 93);
+        color: white;
+        font-weight: bold;
+        font-size: 20px;
+    }
+    .search-container{
+        position: relative;
+        display: flex;
+        align-items: center;
+        
+    }
+    .search-input{
+        padding-right: 3px;
+    }
+label{
+    display:flex ;
+    font-size: 20px;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.Nav-bar{
+    background-color: black;
+    display: flex;
+    color: aliceblue;
+    align-items: center;
+    justify-content: center;
+    padding: 7px 20px ;
+   
+}
+
+.Nav-bar a {
+    margin: 20px;
+    text-decoration: none;
+    color: aliceblue;
+    
+}
+body{
+    background-image: url(Assets/images/homeimagetop.jpg);
+    background-repeat: no-repeat;
+    
+    
+}
+p{
+    font-size: 30PX;
+    text-align: center;
+    text-align: justify;
+    padding-top: 400PX;
+    margin-left: 200PX;
+    margin-right: 200px;
+    font-weight: bold;
+}
+img{
+    height: 270PX;
+    margin: 50PX;
+
+ 
+}
+.NEW{
+    display: flex;
+   margin: 50PX 50PX 50PX 50px;
+   font-weight: bold;
+}
+article{
+   
+    margin-top: 60px;
+    margin-bottom: 0px;
+
+}
+strong{
+    
+    font-size: 50px;
+    text-align: justify;
+}
+.button-c {
+    display:flex ;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+
+.top1{
+    background-color: rgb(19, 183, 93);
+    border-radius: 50%;
+    height: 40px;
+    width: 250px;
+    border: none;
+    color: white;
+    ffont-weight: bold;
+    font-size: 20px;
+    text-align: center;
+    margin: 30px 20px 30px 200px;
+   
+
+   
+}
+.top2{ background-color:rgb(40, 167, 185);
+
+    border-radius: 50%;
+    height: 40px;
+    width: 250px;
+    border: none;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    text-align: center;
+    margin: 30px 200px 30px 20px;
+   
+}
+.middle1{ 
+    background-color: rgb(232, 8, 150);
+    border-radius: 50%;
+    height: 40px;
+    width: 250px;
+    border: none;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    text-align: center;
+    margin: 80px 20px 80px 200px;
+   
+}
+.middle2{ background-color: rgb(32, 7, 228);
+    border-radius: 50%;
+    height: 40px;
+    width: 250px;
+    border: none;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    text-align: center;
+    margin: 80px 200px 80px 20px;}
+   
+.bottom1{ background-color: rgb(19, 183, 93);
+    border-radius: 50%;
+    height: 40px;
+    width: 250px;
+    border: none;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    text-align: center;
+    margin: 80px 20px 80px 200px;
+   
+   
+}
+.bottom2{ background-color:rgb(40, 167, 185);
+    height: 40px;
+    width: 250px;
+    border-radius: 60%;
+    border: none;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    text-align: center;
+    margin: 80px 200px 80px 20px;
+   
+}
+.footer-container{
+    background-color: rgb(40, 167, 185);
+    display: flex;
+    text-align: center;
+    padding: 10px;
+    margin-top: 50px;
+    justify-content: center;
+    color: whitesmoke;
+
+}.follow{
+    margin: 0 200px 0 50px;
+    font-size: 20px;
+}
+i{
+    font-size: 30px;
+    margin: 10px 10px 0 10px;
+    color: black;
+
+
+}
+.strip{
+    background-color: black;
+    height: 6px;
+}
+.last-footer{
+    background-color:rgb(40, 167, 185);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 50px 10px 20px;
+    font-size: 25px;
+    font-weight: bold;
+  
+}
+h4{
+    margin: 0px 500px 0px 50px;
+}
